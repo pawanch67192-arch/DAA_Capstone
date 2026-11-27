@@ -1,0 +1,7 @@
+PASS sorting (matches sorted(), stable, deadline->priority order)
+PASS knapsack (200 random cases equal brute-force optimum)
+PASS dijkstra (heap + array versions match Floyd-Warshall; paths valid)
+PASS tsp (tour valid, never shorter than optimum; avg NN/optimal = 1.077, worst = 1.371)
+PASS end-to-end (every parcel delivered once, no overload, routes start/end at depot)
+
+ALL TESTS PASSED

@@ -1,0 +1,13 @@
+benchmarking sorting ...
+benchmarking knapsack ...
+benchmarking dijkstra ...
+benchmarking tsp ...
+TSP quality: nearest-neighbour is on average 1.094x optimal (worst 1.286x)
+
+Pipeline runtime (ms):
+dataset         sort    knapsack    dijkstra   tsp+route
+small           0.02        0.05        0.05        0.02
+medium          0.28        4.64        8.57        0.25
+large           1.29       79.29      556.70        2.29
+
+Saved charts and results/runtimes.csv
